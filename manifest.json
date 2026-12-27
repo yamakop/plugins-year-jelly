@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "a8f4c2e1-7b3d-4e9a-9c12-5d6e8f0a1b2c",
+    "name": "Year-End Report",
+    "description": "Génère un rapport détaillé de fin d'année (heures de films et séries) et un classement animé des utilisateurs à partir de Playback Reporting, avec bandeau prêt pour JellyFlare.",
+    "overview": "Rapport de fin d'année & classement animé Jellyfin Wrapped.",
+    "owner": "VOTRE_PSEUDO",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "Version initiale : classement utilisateurs, détails Films/Séries, export HTML animé Jellyfin Wrapped et bandeau JellyFlare.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/VOTRE_PSEUDO/VOTRE_REPO/main/Jellyfin.Plugin.YearEndReport-1.0.0.zip",
+        "checksum": "3cc600b3e2a4825864a2fe4eb5299c77",
+        "timestamp": "2026-12-27T20:22:00Z"
+      }
+    ]
+  }
+]
